@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Kasir Digital</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>Kasir Digital</h1>
+</header>
+
+<div class="container">
+
+<div class="produk">
+<h2>Tambah Produk</h2>
+
+<input type="text" id="nama" placeholder="Nama produk">
+<input type="number" id="harga" placeholder="Harga">
+
+<button onclick="tambahProduk()">Tambah</button>
+</div>
+
+<div class="keranjang">
+
+<h2>Keranjang</h2>
+
+<table>
+<thead>
+<tr>
+<th>Produk</th>
+<th>Harga</th>
+<th>Aksi</th>
+</tr>
+</thead>
+
+<tbody id="list"></tbody>
+</table>
+
+<div class="total">
+Total : Rp <span id="total">0</span>
+</div>
+
+<div class="bayar">
+
+<input type="number" id="uang" placeholder="Uang pembeli">
+
+<button onclick="bayar()">Bayar</button>
+
+<p>Kembalian : Rp <span id="kembali">0</span></p>
+
+<button onclick="printStruk()">Print Struk</button>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
